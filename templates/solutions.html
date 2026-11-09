@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solutions | FixBase</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/solutions.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container navbar">
+            <a href="base.html" class="logo" aria-label="FixBase home">
+                Fix<span class="accent">Base</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="base.html">Home</a>
+                <a href="devices.html">Devices</a>
+                <a href="solutions.html" class="active">Solutions</a>
+                <a href="community.html">Community</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="solutions.html" class="btn btn-outline">Explore Guides</a>
+                <a href="community.html" class="btn btn-primary">Share a Fix</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="base.html">Home</a>
+                    <span>></span>
+                    Solutions
+                </div>
+
+                <span class="eyebrow eyebrow-dark">KNOWLEDGE BASE</span>
+                <h1>Find your <em>solution.</em></h1>
+                <p>Search example troubleshooting guides and find a useful next step.</p>
+
+                <div class="page-search">
+                    <label class="sr-only" for="solution-search">Search problems</label>
+                    <input
+                        type="search"
+                        id="solution-search"
+                        placeholder="Search problems: Wi-Fi, charging, screen"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TROUBLESHOOTING GUIDES</span>
+                        <h2>Browse solutions</h2>
+                        <p>Choose a category or search by symptom.</p>
+                    </div>
+                    <span class="counter" id="solution-count">6 guides</span>
+                </div>
+
+                <div class="filter-row" aria-label="Filter guides">
+                    <button class="filter-chip active" type="button" data-solution-filter="all">
+                        All guides
+                    </button>
+                    <button class="filter-chip" type="button" data-solution-filter="laptop">
+                        Laptops
+                    </button>
+                    <button class="filter-chip" type="button" data-solution-filter="phone">
+                        Phones
+                    </button>
+                    <button class="filter-chip" type="button" data-solution-filter="desktop">
+                        Desktops
+                    </button>
+                    <button class="filter-chip" type="button" data-solution-filter="audio">
+                        Audio
+                    </button>
+                    <button class="filter-chip" type="button" data-solution-filter="printer">
+                        Printers
+                    </button>
+                </div>
+
+                <div class="solutions-grid" id="solutions-grid">
+                    <article
+                        class="solution-card"
+                        data-device="laptop"
+                        data-search="wi-fi not connecting your device has trouble joining a wireless network network wifi internet connection"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Network</span>
+                        </div>
+                        <h3>Wi-Fi not connecting</h3>
+                        <p>Your device has trouble joining a wireless network.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue.html">Open guide</a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="solution-card"
+                        data-device="laptop"
+                        data-search="laptop running hot fan loud laptop feels hotter than usual performance overheating temperature"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Performance</span>
+                        </div>
+                        <h3>Laptop running hot</h3>
+                        <p>The fan is loud or the laptop feels hotter than usual.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue-overheating.html">Open guide</a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="solution-card"
+                        data-device="phone"
+                        data-search="phone will not charge battery level does not rise charging power battery cable"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Power</span>
+                        </div>
+                        <h3>Phone will not charge</h3>
+                        <p>The battery level does not rise when charging.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue-charging.html">Open guide</a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="solution-card"
+                        data-device="desktop"
+                        data-search="blank display computer turns on screen appears black display monitor"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Display</span>
+                        </div>
+                        <h3>Blank display</h3>
+                        <p>A computer turns on but its screen appears black.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue.html">Open guide</a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="solution-card"
+                        data-device="audio"
+                        data-search="no sound speakers audio silent wrong output headphones"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Audio</span>
+                        </div>
+                        <h3>No sound from speakers</h3>
+                        <p>Audio plays silently or through the wrong output.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue.html">Open guide</a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="solution-card"
+                        data-device="printer"
+                        data-search="printer not responding print job stuck connectivity printing offline"
+                    >
+                        <div class="solution-card-top">
+                            <span class="pill">Connectivity</span>
+                        </div>
+                        <h3>Printer not responding</h3>
+                        <p>The printer does not appear or a print job is stuck.</p>
+                        <div class="solution-card-footer">
+                            <span class="level easy">Beginner</span>
+                            <a href="issue.html">Open guide</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="empty-state" id="solutions-empty" hidden>
+                    <h3>No matching guides yet</h3>
+                    <p>Try a different term or choose "All guides".</p>
+                </div>
+
+                <p class="demo-note">
+                    Note: these are frontend example guides, not a complete repair database.
+                    Additional device categories will be added later.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="base.html" class="logo">
+                    Fix<span class="accent">Base</span>
+                </a>
+                <p>Understand device problems. Find practical, safer troubleshooting guides.</p>
+                <span class="footer-chip">Built for curious problem-solvers</span>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="base.html">Home</a>
+                <a href="devices.html">Devices</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="community.html">Community</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Good to know</h3>
+                <p>
+                    These are example guides. Stop if your device is damaged, swollen, unusually
+                    hot, or unsafe. Ask a qualified repair professional.
+                </p>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>(C) <span id="year">2026</span> FixBase. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>
